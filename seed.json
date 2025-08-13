@@ -1,0 +1,73 @@
+[
+  {
+    "model": "careers.career",
+    "pk": 1,
+    "fields": {
+      "name": "Dasturchi (Backend)",
+      "description": "Server tarafida API va ma'lumotlar bazasi bilan ishlaydi.",
+      "required_skills": "Python, Django, SQL, Git",
+      "avg_salary": "$800-$2000",
+      "study_duration_years": 4,
+      "market_demand": 5,
+      "vec_matematika": 4.5,
+      "vec_mantiq": 5.0,
+      "vec_ijod": 3.0,
+      "vec_muloqot": 3.0,
+      "vec_liderlik": 3.0
+    }
+  },
+  {
+    "model": "careers.career",
+    "pk": 2,
+    "fields": {
+      "name": "UI/UX Dizayner",
+      "description": "Foydalanuvchi interfeysi va tajribasini loyihalaydi.",
+      "required_skills": "Figma, Prototyping, Research, Visual design",
+      "avg_salary": "$700-$1800",
+      "study_duration_years": 4,
+      "market_demand": 4,
+      "vec_matematika": 2.0,
+      "vec_mantiq": 3.0,
+      "vec_ijod": 5.0,
+      "vec_muloqot": 4.0,
+      "vec_liderlik": 3.5
+    }
+  },
+  {
+    "model": "careers.career",
+    "pk": 3,
+    "fields": {
+      "name": "Biznes Analitik",
+      "description": "Talablarni tahlil qiladi, jarayonlarni optimallashtiradi.",
+      "required_skills": "Analysis, SQL, Communication, Docs",
+      "avg_salary": "$900-$2200",
+      "study_duration_years": 4,
+      "market_demand": 4,
+      "vec_matematika": 3.5,
+      "vec_mantiq": 4.5,
+      "vec_ijod": 3.0,
+      "vec_muloqot": 4.5,
+      "vec_liderlik": 4.0
+    }
+  },
+  {
+    "model": "universities.university",
+    "pk": 1,
+    "fields": {
+      "name": "INHA University in Tashkent",
+      "location": "Toshkent",
+      "website": "https://inha.uz",
+      "programs": "IT, CS"
+    }
+  },
+  {
+    "model": "universities.university",
+    "pk": 2,
+    "fields": {
+      "name": "TUIT",
+      "location": "Toshkent",
+      "website": "https://tuit.uz",
+      "programs": "Telecom, CS, SE"
+    }
+  }
+]
